@@ -1,0 +1,15 @@
+{
+  "name": "codingclubrvce-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs && node tools/readme.mjs",
+    "live": "node tools/live.mjs",
+    "preview": "node tools/preview.mjs"
+  },
+  "devDependencies": {
+    "fontkit": "^2.0.4",
+    "simple-icons": "^16.34.0",
+    "wawoff2": "^2.0.1"
+  }
+}

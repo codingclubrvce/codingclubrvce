@@ -1,0 +1,145 @@
+{
+  "name": "Coding Club RVCE",
+  "shortName": "CODING CLUB RVCE",
+  "founded": 2016,
+  "year": 2026,
+  "tagline": "A Decade of Code",
+  "location": "3rd Floor, ISE Dept, RVCE, Mysuru Road, Bengaluru",
+  "website": "https://www.codingclubrvce.com",
+  "eventsUrl": "https://www.codingclubrvce.com/events",
+  "teamUrl": "https://www.codingclubrvce.com/team",
+  "aboutUrl": "https://www.codingclubrvce.com/about",
+  "email": "codingclub@rvce.edu.in",
+  "github": "https://github.com/codingclubrvce",
+  "linkedin": "https://www.linkedin.com/company/coding-club-rvce/",
+  "instagram": "https://www.instagram.com/codingclubrvce",
+  "repos": [
+    {
+      "slug": "RVCE-Coding-Bootkit",
+      "slot": "BAY 01",
+      "tag": "ONBOARDING",
+      "summary": "First-year starter kit: Git, Linux, C++, networking, web, and databases.",
+      "fallbackStars": 88,
+      "fallbackForks": 18,
+      "fallbackLang": "C++",
+      "fallbackPushed": "2026-06-30"
+    },
+    {
+      "slug": "Placement_Prep",
+      "slot": "BAY 02",
+      "tag": "INTERVIEWS",
+      "summary": "DSA, OS, DBMS, networks, and OOP notes maintained across graduating batches.",
+      "fallbackStars": 31,
+      "fallbackForks": 2,
+      "fallbackLang": "Docs",
+      "fallbackPushed": "2024-07-10"
+    },
+    {
+      "slug": "AI-ML-101",
+      "slot": "BAY 03",
+      "tag": "NOTEBOOKS",
+      "summary": "Hands-on machine learning models and Jupyter notebooks ready to plug into projects.",
+      "fallbackStars": 7,
+      "fallbackForks": 3,
+      "fallbackLang": "Jupyter",
+      "fallbackPushed": "2023-11-30"
+    },
+    {
+      "slug": "overnight-hackthon-2025",
+      "slot": "BAY 04",
+      "tag": "HACKATHON",
+      "summary": "Problem statements, starter scaffolds, and submissions from the 2025 overnight sprint.",
+      "fallbackStars": 2,
+      "fallbackForks": 0,
+      "fallbackLang": "Sprint",
+      "fallbackPushed": "2025-12-04"
+    }
+  ],
+  "verticals": [
+    {
+      "id": "CH-01",
+      "name": "AIML",
+      "icon": "siPytorch",
+      "color": "#38bdf8",
+      "focus": "Deep learning, NLP, vision, and applied model engineering."
+    },
+    {
+      "id": "CH-02",
+      "name": "Blockchain",
+      "icon": "siEthereum",
+      "color": "#a78bfa",
+      "focus": "Smart contracts, Web3 security, and on-chain forensics."
+    },
+    {
+      "id": "CH-03",
+      "name": "Competitive Prog.",
+      "icon": "siCplusplus",
+      "color": "#fbbf24",
+      "focus": "Algorithms, data structures, and weekly timed contests."
+    },
+    {
+      "id": "CH-04",
+      "name": "Cybersecurity",
+      "icon": "siKalilinux",
+      "color": "#34d399",
+      "focus": "CTFs, cryptography, reverse engineering, and digital forensics."
+    },
+    {
+      "id": "CH-05",
+      "name": "Development",
+      "icon": "siReact",
+      "color": "#60a5fa",
+      "focus": "Full-stack web, mobile apps, Docker, and open source."
+    },
+    {
+      "id": "CH-06",
+      "name": "Design",
+      "icon": "siFigma",
+      "color": "#fb7185",
+      "focus": "Visual identity, event branding, UI systems, and media."
+    }
+  ],
+  "events": [
+    {
+      "code": "OCT 2026",
+      "title": "DECACODE: 10th Anniversary Hackathon",
+      "place": "Design Thinking Huddle",
+      "kind": "Flagship Sprint"
+    },
+    {
+      "code": "OCT 2026",
+      "title": "THE DECADE: 10 Years of Coding Club RVCE",
+      "place": "RVCE Campus",
+      "kind": "Milestone"
+    },
+    {
+      "code": "OCT 2026",
+      "title": "Voyage to Ithaca CTF 2026",
+      "place": "Design Thinking Huddle",
+      "kind": "Security CTF"
+    },
+    {
+      "code": "ANNUAL",
+      "title": "Overnight Hackathon",
+      "place": "3rd Floor, ISE Dept",
+      "kind": "Sunset to Sunrise"
+    },
+    {
+      "code": "INDUSTRY",
+      "title": "Volvo Hackathon",
+      "place": "With Volvo Cars",
+      "kind": "Mobility Track"
+    },
+    {
+      "code": "WEEKLY",
+      "title": "Friday Night Contests & Code Quest",
+      "place": "Online + Editorials",
+      "kind": "CP Series"
+    }
+  ],
+  "faculty": [
+    "Dr. Sagar B. M.",
+    "Dr. Padmashree T.",
+    "Rushikesh A. P."
+  ]
+}
